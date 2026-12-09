@@ -1,16 +1,17 @@
 {
-  "generatedAt": "2026-12-09T04:42:38.358Z",
+  "generatedAt": "2026-12-09T18:51:10.944Z",
   "spots": {
     "bor": {
       "score": 15,
       "band": "Poor",
       "subScores": {
-        "temperature": 47.2,
-        "wetness": 50,
+        "temperature": 55.2,
+        "wetness": 0,
         "humidity": 0,
-        "wind": 94.7
+        "wind": 100
       },
       "overridesApplied": [
+        "precipitating_now",
         "wet_sensitive_rock",
         "verglas_risk"
       ],
@@ -19,32 +20,32 @@
           "score": 15,
           "band": "Poor",
           "subScores": {
-            "temperature": 52,
+            "temperature": 56,
             "wetness": 0,
             "humidity": 0,
-            "wind": 94.3
+            "wind": 100
           },
           "overridesApplied": [
             "precipitating_now",
             "wet_sensitive_rock",
             "verglas_risk"
           ],
-          "at": "2026-12-09T08:00",
+          "at": "2026-12-09T22:00",
           "raw": {
-            "temp": -2,
+            "temp": -1,
             "humidity": 99,
-            "windKmh": 12.3,
-            "windGustKmh": 24.5,
-            "precipMm": 0,
-            "visibilityM": 260,
-            "weatherCode": 77
+            "windKmh": 16.1,
+            "windGustKmh": 35.3,
+            "precipMm": 0.4,
+            "visibilityM": 940,
+            "weatherCode": 71
           }
         },
         "+6h": {
           "score": 15,
           "band": "Poor",
           "subScores": {
-            "temperature": 55.2,
+            "temperature": 58,
             "wetness": 0,
             "humidity": 0,
             "wind": 100
@@ -54,436 +55,449 @@
             "wet_sensitive_rock",
             "verglas_risk"
           ],
-          "at": "2026-12-09T11:00",
+          "at": "2026-12-10T01:00",
           "raw": {
-            "temp": -1.2,
+            "temp": -0.5,
             "humidity": 97,
-            "windKmh": 16.3,
-            "windGustKmh": 32.4,
-            "precipMm": 0,
-            "visibilityM": 360,
-            "weatherCode": 71
+            "windKmh": 15.3,
+            "windGustKmh": 32,
+            "precipMm": 0.6,
+            "visibilityM": 980,
+            "weatherCode": 85
           }
         },
         "+12h": {
-          "score": 15,
-          "band": "Poor",
+          "score": 20,
+          "band": "Fair",
           "subScores": {
-            "temperature": 54.8,
+            "temperature": 61.6,
             "wetness": 0,
             "humidity": 0,
             "wind": 100
           },
           "overridesApplied": [
             "precipitating_now",
-            "wet_sensitive_rock",
-            "verglas_risk"
+            "wet_sensitive_rock"
           ],
-          "at": "2026-12-09T17:00",
+          "at": "2026-12-10T07:00",
           "raw": {
-            "temp": -1.3,
-            "humidity": 98,
-            "windKmh": 19.1,
-            "windGustKmh": 37.8,
-            "precipMm": 1.1,
-            "visibilityM": 980,
-            "weatherCode": 73
+            "temp": 0.4,
+            "humidity": 100,
+            "windKmh": 13.2,
+            "windGustKmh": 28.8,
+            "precipMm": 0.4,
+            "visibilityM": 540,
+            "weatherCode": 85
           }
         }
       },
       "raw": {
-        "temp": -3.2,
-        "feelsLike": -7.5,
-        "humidity": 97,
-        "windKmh": 11.8,
-        "windGustKmh": 24.8,
+        "temp": -1.2,
+        "feelsLike": -6.1,
+        "humidity": 100,
+        "windKmh": 18.1,
+        "windGustKmh": 38.2,
         "precipMm": 0,
-        "visibilityM": 180,
-        "weatherCode": 3,
-        "hoursSinceRain": 12,
-        "observedAt": "2026-12-09T05:30",
+        "visibilityM": 1120,
+        "weatherCode": 77,
+        "hoursSinceRain": 0,
+        "observedAt": "2026-12-09T19:45",
         "timezone": "Europe/Prague"
       }
     },
     "kamienna-gora": {
-      "score": 25,
+      "score": 20,
       "band": "Fair",
       "subScores": {
-        "temperature": 48,
-        "wetness": 56.3,
-        "humidity": 66,
-        "wind": 70
+        "temperature": 60,
+        "wetness": 0,
+        "humidity": 34,
+        "wind": 100
       },
       "overridesApplied": [
+        "precipitating_now",
         "wet_sensitive_rock"
       ],
       "predictions": {
         "+3h": {
-          "score": 25,
+          "score": 20,
           "band": "Fair",
           "subScores": {
-            "temperature": 54.8,
-            "wetness": 62.5,
-            "humidity": 24,
-            "wind": 70
+            "temperature": 62,
+            "wetness": 0,
+            "humidity": 36,
+            "wind": 100
           },
           "overridesApplied": [
+            "precipitating_now",
             "wet_sensitive_rock"
           ],
-          "at": "2026-12-09T08:00",
+          "at": "2026-12-09T22:00",
           "raw": {
-            "temp": -1.3,
-            "humidity": 88,
-            "windKmh": 2.6,
-            "windGustKmh": 2.2,
-            "precipMm": 0,
-            "visibilityM": 720,
-            "weatherCode": 3
+            "temp": 0.5,
+            "humidity": 82,
+            "windKmh": 21.3,
+            "windGustKmh": 40.7,
+            "precipMm": 0.2,
+            "visibilityM": 4420,
+            "weatherCode": 71
           }
         },
         "+6h": {
-          "score": 25,
+          "score": 20,
           "band": "Fair",
           "subScores": {
-            "temperature": 62.4,
-            "wetness": 61.8,
-            "humidity": 38,
-            "wind": 80.2
+            "temperature": 66.8,
+            "wetness": 0,
+            "humidity": 30,
+            "wind": 100
           },
           "overridesApplied": [
+            "precipitating_now",
             "wet_sensitive_rock"
           ],
-          "at": "2026-12-09T11:00",
+          "at": "2026-12-10T01:00",
           "raw": {
-            "temp": 0.6,
-            "humidity": 81,
-            "windKmh": 5.2,
-            "windGustKmh": 14.4,
-            "precipMm": 0,
-            "visibilityM": 3500,
-            "weatherCode": 3
+            "temp": 1.7,
+            "humidity": 85,
+            "windKmh": 18.2,
+            "windGustKmh": 33.5,
+            "precipMm": 0.2,
+            "visibilityM": 5200,
+            "weatherCode": 61
           }
         },
         "+12h": {
           "score": 20,
           "band": "Fair",
           "subScores": {
-            "temperature": 60,
+            "temperature": 69.2,
             "wetness": 0,
-            "humidity": 40,
-            "wind": 83.7
+            "humidity": 22,
+            "wind": 100
           },
           "overridesApplied": [
             "precipitating_now",
             "wet_sensitive_rock"
           ],
-          "at": "2026-12-09T17:00",
+          "at": "2026-12-10T07:00",
           "raw": {
-            "temp": 0,
-            "humidity": 80,
-            "windKmh": 6,
-            "windGustKmh": 16.9,
+            "temp": 2.3,
+            "humidity": 89,
+            "windKmh": 20.7,
+            "windGustKmh": 40.3,
             "precipMm": 0.1,
-            "visibilityM": 5280,
-            "weatherCode": 71
+            "visibilityM": 1160,
+            "weatherCode": 80
           }
         }
       },
       "raw": {
-        "temp": -3,
-        "feelsLike": -6.2,
-        "humidity": 67,
-        "windKmh": 0.7,
-        "windGustKmh": 1.4,
+        "temp": 0,
+        "feelsLike": -5.7,
+        "humidity": 83,
+        "windKmh": 22.1,
+        "windGustKmh": 43.2,
         "precipMm": 0,
-        "visibilityM": 280,
-        "weatherCode": 3,
-        "hoursSinceRain": 15,
-        "observedAt": "2026-12-09T05:30",
+        "visibilityM": 5860,
+        "weatherCode": 71,
+        "hoursSinceRain": 0,
+        "observedAt": "2026-12-09T19:45",
         "timezone": "Europe/Warsaw"
       }
     },
     "smietniczek": {
-      "score": 60,
-      "band": "Excellent",
+      "score": 20,
+      "band": "Fair",
       "subScores": {
-        "temperature": 58.8,
-        "wetness": 56.3,
-        "humidity": 42,
-        "wind": 85.2
+        "temperature": 67.6,
+        "wetness": 0,
+        "humidity": 16,
+        "wind": 100
       },
-      "overridesApplied": [],
+      "overridesApplied": [
+        "precipitating_now"
+      ],
       "predictions": {
         "+3h": {
-          "score": 62,
-          "band": "Excellent",
+          "score": 20,
+          "band": "Fair",
           "subScores": {
-            "temperature": 64.8,
-            "wetness": 62.5,
-            "humidity": 36,
-            "wind": 84.2
+            "temperature": 69.2,
+            "wetness": 0,
+            "humidity": 8,
+            "wind": 100
           },
-          "overridesApplied": [],
-          "at": "2026-12-09T08:00",
+          "overridesApplied": [
+            "precipitating_now"
+          ],
+          "at": "2026-12-09T22:00",
           "raw": {
-            "temp": 1.2,
-            "humidity": 82,
-            "windKmh": 7.9,
-            "windGustKmh": 17.3,
-            "precipMm": 0,
-            "visibilityM": 380,
-            "weatherCode": 3
+            "temp": 2.3,
+            "humidity": 93,
+            "windKmh": 18.8,
+            "windGustKmh": 41,
+            "precipMm": 1.1,
+            "visibilityM": 3820,
+            "weatherCode": 61
           }
         },
         "+6h": {
-          "score": 63,
-          "band": "Excellent",
+          "score": 20,
+          "band": "Fair",
           "subScores": {
-            "temperature": 69.6,
-            "wetness": 53.8,
-            "humidity": 40,
-            "wind": 85.8
+            "temperature": 72.4,
+            "wetness": 0,
+            "humidity": 4,
+            "wind": 100
           },
-          "overridesApplied": [],
-          "at": "2026-12-09T11:00",
+          "overridesApplied": [
+            "precipitating_now"
+          ],
+          "at": "2026-12-10T01:00",
           "raw": {
-            "temp": 2.4,
-            "humidity": 80,
-            "windKmh": 8.1,
-            "windGustKmh": 18.4,
-            "precipMm": 0,
-            "visibilityM": 1620,
-            "weatherCode": 3
+            "temp": 3.1,
+            "humidity": 94,
+            "windKmh": 18.4,
+            "windGustKmh": 40.3,
+            "precipMm": 0.1,
+            "visibilityM": 3280,
+            "weatherCode": 80
           }
         },
         "+12h": {
           "score": 20,
           "band": "Fair",
           "subScores": {
-            "temperature": 64.8,
+            "temperature": 75.6,
             "wetness": 0,
-            "humidity": 12,
-            "wind": 78.6
+            "humidity": 8,
+            "wind": 100
           },
           "overridesApplied": [
             "precipitating_now"
           ],
-          "at": "2026-12-09T17:00",
+          "at": "2026-12-10T07:00",
           "raw": {
-            "temp": 1.2,
-            "humidity": 92,
-            "windKmh": 6.4,
-            "windGustKmh": 13.3,
-            "precipMm": 0.7,
-            "visibilityM": 5200,
-            "weatherCode": 61
+            "temp": 3.9,
+            "humidity": 93,
+            "windKmh": 16.6,
+            "windGustKmh": 36.7,
+            "precipMm": 0.3,
+            "visibilityM": 1760,
+            "weatherCode": 80
           }
         }
       },
       "raw": {
-        "temp": -0.3,
-        "feelsLike": -4.2,
-        "humidity": 79,
-        "windKmh": 8.4,
-        "windGustKmh": 18,
-        "precipMm": 0,
-        "visibilityM": 400,
-        "weatherCode": 3,
-        "hoursSinceRain": 15,
-        "observedAt": "2026-12-09T05:30",
+        "temp": 1.9,
+        "feelsLike": -2.1,
+        "humidity": 91,
+        "windKmh": 13.4,
+        "windGustKmh": 28.8,
+        "precipMm": 0.3,
+        "visibilityM": 5600,
+        "weatherCode": 61,
+        "hoursSinceRain": 0,
+        "observedAt": "2026-12-09T19:45",
         "timezone": "Europe/Warsaw"
       }
     },
     "jerzmanice": {
-      "score": 15,
-      "band": "Poor",
+      "score": 20,
+      "band": "Fair",
       "subScores": {
-        "temperature": 56,
-        "wetness": 58.3,
-        "humidity": 24,
-        "wind": 79.6
+        "temperature": 68.4,
+        "wetness": 0,
+        "humidity": 4,
+        "wind": 100
       },
       "overridesApplied": [
-        "wet_sensitive_rock",
-        "verglas_risk"
+        "precipitating_now",
+        "wet_sensitive_rock"
       ],
       "predictions": {
         "+3h": {
-          "score": 25,
-          "band": "Fair",
-          "subScores": {
-            "temperature": 63.2,
-            "wetness": 64.6,
-            "humidity": 12,
-            "wind": 81.1
-          },
-          "overridesApplied": [
-            "wet_sensitive_rock"
-          ],
-          "at": "2026-12-09T08:00",
-          "raw": {
-            "temp": 0.8,
-            "humidity": 92,
-            "windKmh": 7.1,
-            "windGustKmh": 15.1,
-            "precipMm": 0,
-            "visibilityM": 980,
-            "weatherCode": 3
-          }
-        },
-        "+6h": {
           "score": 20,
           "band": "Fair",
           "subScores": {
-            "temperature": 71.6,
+            "temperature": 69.6,
             "wetness": 0,
-            "humidity": 24,
-            "wind": 93.3
+            "humidity": 4,
+            "wind": 100
           },
           "overridesApplied": [
             "precipitating_now",
             "wet_sensitive_rock"
           ],
-          "at": "2026-12-09T11:00",
+          "at": "2026-12-09T22:00",
           "raw": {
-            "temp": 2.9,
-            "humidity": 88,
-            "windKmh": 12.6,
-            "windGustKmh": 23.8,
-            "precipMm": 0,
-            "visibilityM": 7080,
+            "temp": 2.4,
+            "humidity": 94,
+            "windKmh": 15.3,
+            "windGustKmh": 30.6,
+            "precipMm": 0.9,
+            "visibilityM": 4520,
             "weatherCode": 61
           }
         },
+        "+6h": {
+          "score": 20,
+          "band": "Fair",
+          "subScores": {
+            "temperature": 75.2,
+            "wetness": 0,
+            "humidity": 0,
+            "wind": 100
+          },
+          "overridesApplied": [
+            "precipitating_now",
+            "wet_sensitive_rock"
+          ],
+          "at": "2026-12-10T01:00",
+          "raw": {
+            "temp": 3.8,
+            "humidity": 95,
+            "windKmh": 17.7,
+            "windGustKmh": 34.9,
+            "precipMm": 0.4,
+            "visibilityM": 7540,
+            "weatherCode": 80
+          }
+        },
         "+12h": {
+          "score": 20,
+          "band": "Fair",
+          "subScores": {
+            "temperature": 78,
+            "wetness": 0,
+            "humidity": 0,
+            "wind": 100
+          },
+          "overridesApplied": [
+            "precipitating_now",
+            "wet_sensitive_rock"
+          ],
+          "at": "2026-12-10T07:00",
+          "raw": {
+            "temp": 4.5,
+            "humidity": 95,
+            "windKmh": 15.1,
+            "windGustKmh": 31.7,
+            "precipMm": 0.2,
+            "visibilityM": 4740,
+            "weatherCode": 80
+          }
+        }
+      },
+      "raw": {
+        "temp": 2.1,
+        "feelsLike": -2,
+        "humidity": 94,
+        "windKmh": 14.6,
+        "windGustKmh": 31.3,
+        "precipMm": 0.2,
+        "visibilityM": 4400,
+        "weatherCode": 61,
+        "hoursSinceRain": 0,
+        "observedAt": "2026-12-09T19:45",
+        "timezone": "Europe/Warsaw"
+      }
+    },
+    "sokoliki": {
+      "score": 20,
+      "band": "Fair",
+      "subScores": {
+        "temperature": 63.6,
+        "wetness": 0,
+        "humidity": 8,
+        "wind": 99.3
+      },
+      "overridesApplied": [
+        "precipitating_now"
+      ],
+      "predictions": {
+        "+3h": {
           "score": 20,
           "band": "Fair",
           "subScores": {
             "temperature": 64.4,
             "wetness": 0,
-            "humidity": 12,
-            "wind": 80.2
+            "humidity": 4,
+            "wind": 100
           },
           "overridesApplied": [
-            "precipitating_now",
-            "wet_sensitive_rock"
+            "precipitating_now"
           ],
-          "at": "2026-12-09T17:00",
+          "at": "2026-12-09T22:00",
           "raw": {
             "temp": 1.1,
-            "humidity": 92,
-            "windKmh": 7.5,
-            "windGustKmh": 14.4,
-            "precipMm": 0.8,
-            "visibilityM": 6640,
+            "humidity": 94,
+            "windKmh": 6.6,
+            "windGustKmh": 29.5,
+            "precipMm": 0.4,
+            "visibilityM": 4620,
             "weatherCode": 61
-          }
-        }
-      },
-      "raw": {
-        "temp": -1,
-        "feelsLike": -4.5,
-        "humidity": 88,
-        "windKmh": 6.9,
-        "windGustKmh": 14,
-        "precipMm": 0,
-        "visibilityM": 1160,
-        "weatherCode": 3,
-        "hoursSinceRain": 16,
-        "observedAt": "2026-12-09T05:30",
-        "timezone": "Europe/Warsaw"
-      }
-    },
-    "sokoliki": {
-      "score": 15,
-      "band": "Poor",
-      "subScores": {
-        "temperature": 54,
-        "wetness": 50,
-        "humidity": 48,
-        "wind": 94.7
-      },
-      "overridesApplied": [
-        "verglas_risk"
-      ],
-      "predictions": {
-        "+3h": {
-          "score": 60,
-          "band": "Excellent",
-          "subScores": {
-            "temperature": 60.4,
-            "wetness": 56.3,
-            "humidity": 32,
-            "wind": 91.8
-          },
-          "overridesApplied": [],
-          "at": "2026-12-09T08:00",
-          "raw": {
-            "temp": 0.1,
-            "humidity": 84,
-            "windKmh": 4.7,
-            "windGustKmh": 22.7,
-            "precipMm": 0,
-            "visibilityM": 380,
-            "weatherCode": 3
           }
         },
         "+6h": {
-          "score": 57,
-          "band": "Good",
+          "score": 20,
+          "band": "Fair",
           "subScores": {
-            "temperature": 65.6,
-            "wetness": 47.5,
-            "humidity": 28,
-            "wind": 82.1
+            "temperature": 69.2,
+            "wetness": 0,
+            "humidity": 0,
+            "wind": 100
           },
-          "overridesApplied": [],
-          "at": "2026-12-09T11:00",
+          "overridesApplied": [
+            "precipitating_now"
+          ],
+          "at": "2026-12-10T01:00",
           "raw": {
-            "temp": 1.4,
-            "humidity": 86,
-            "windKmh": 3.4,
-            "windGustKmh": 15.8,
-            "precipMm": 0,
-            "visibilityM": 9780,
-            "weatherCode": 3
+            "temp": 2.3,
+            "humidity": 98,
+            "windKmh": 13.8,
+            "windGustKmh": 43.6,
+            "precipMm": 0.1,
+            "visibilityM": 8380,
+            "weatherCode": 80
           }
         },
         "+12h": {
           "score": 20,
           "band": "Fair",
           "subScores": {
-            "temperature": 64.8,
+            "temperature": 72,
             "wetness": 0,
-            "humidity": 20,
-            "wind": 85.2
+            "humidity": 0,
+            "wind": 100
           },
           "overridesApplied": [
             "precipitating_now"
           ],
-          "at": "2026-12-09T17:00",
+          "at": "2026-12-10T07:00",
           "raw": {
-            "temp": 1.2,
-            "humidity": 90,
-            "windKmh": 3.6,
-            "windGustKmh": 18,
-            "precipMm": 0.3,
-            "visibilityM": 6180,
-            "weatherCode": 61
+            "temp": 3,
+            "humidity": 98,
+            "windKmh": 14.2,
+            "windGustKmh": 44.6,
+            "precipMm": 0.1,
+            "visibilityM": 2520,
+            "weatherCode": 80
           }
         }
       },
       "raw": {
-        "temp": -1.5,
-        "feelsLike": -5.3,
-        "humidity": 76,
-        "windKmh": 6.5,
-        "windGustKmh": 24.8,
-        "precipMm": 0,
-        "visibilityM": 480,
-        "weatherCode": 3,
-        "hoursSinceRain": 12,
-        "observedAt": "2026-12-09T05:30",
+        "temp": 0.9,
+        "feelsLike": -2.3,
+        "humidity": 93,
+        "windKmh": 7.1,
+        "windGustKmh": 28.1,
+        "precipMm": 0.3,
+        "visibilityM": 6140,
+        "weatherCode": 61,
+        "hoursSinceRain": 0,
+        "observedAt": "2026-12-09T19:45",
         "timezone": "Europe/Warsaw"
       }
     },
@@ -491,10 +505,10 @@
       "score": 15,
       "band": "Poor",
       "subScores": {
-        "temperature": 55.6,
-        "wetness": 36.7,
-        "humidity": 24,
-        "wind": 100
+        "temperature": 57.2,
+        "wetness": 55.8,
+        "humidity": 0,
+        "wind": 89.3
       },
       "overridesApplied": [
         "verglas_risk"
@@ -504,721 +518,46 @@
           "score": 15,
           "band": "Poor",
           "subScores": {
-            "temperature": 54,
-            "wetness": 46.7,
-            "humidity": 24,
-            "wind": 98.8
-          },
-          "overridesApplied": [
-            "verglas_risk"
-          ],
-          "at": "2026-12-09T08:00",
-          "raw": {
-            "temp": -1.5,
-            "humidity": 88,
-            "windKmh": 14.4,
-            "windGustKmh": 27.7,
-            "precipMm": 0,
-            "visibilityM": 7340,
-            "weatherCode": 3
-          }
-        },
-        "+6h": {
-          "score": 58,
-          "band": "Good",
-          "subScores": {
-            "temperature": 56,
-            "wetness": 54.2,
-            "humidity": 30,
-            "wind": 95.8
-          },
-          "overridesApplied": [],
-          "at": "2026-12-09T11:00",
-          "raw": {
-            "temp": -1,
-            "humidity": 85,
-            "windKmh": 12.2,
-            "windGustKmh": 25.6,
-            "precipMm": 0,
-            "visibilityM": 8900,
-            "weatherCode": 3
-          }
-        },
-        "+12h": {
-          "score": 15,
-          "band": "Poor",
-          "subScores": {
-            "temperature": 56.8,
-            "wetness": 51.7,
-            "humidity": 12,
-            "wind": 89.7
-          },
-          "overridesApplied": [
-            "verglas_risk"
-          ],
-          "at": "2026-12-09T17:00",
-          "raw": {
-            "temp": -0.8,
-            "humidity": 92,
-            "windKmh": 10.8,
-            "windGustKmh": 21.2,
-            "precipMm": 0,
-            "visibilityM": 5620,
-            "weatherCode": 3
-          }
-        }
-      },
-      "raw": {
-        "temp": -1.1,
-        "feelsLike": -6.1,
-        "humidity": 88,
-        "windKmh": 16.6,
-        "windGustKmh": 36,
-        "precipMm": 0,
-        "visibilityM": 28540,
-        "weatherCode": 3,
-        "hoursSinceRain": 8,
-        "observedAt": "2026-12-09T05:30",
-        "timezone": "Europe/Warsaw"
-      }
-    },
-    "morsko": {
-      "score": 15,
-      "band": "Poor",
-      "subScores": {
-        "temperature": 56.4,
-        "wetness": 36.7,
-        "humidity": 26,
-        "wind": 100
-      },
-      "overridesApplied": [
-        "verglas_risk"
-      ],
-      "predictions": {
-        "+3h": {
-          "score": 15,
-          "band": "Poor",
-          "subScores": {
-            "temperature": 54.8,
-            "wetness": 46.7,
-            "humidity": 26,
-            "wind": 100
-          },
-          "overridesApplied": [
-            "verglas_risk"
-          ],
-          "at": "2026-12-09T08:00",
-          "raw": {
-            "temp": -1.3,
-            "humidity": 87,
-            "windKmh": 13,
-            "windGustKmh": 30.6,
-            "precipMm": 0,
-            "visibilityM": 8040,
-            "weatherCode": 3
-          }
-        },
-        "+6h": {
-          "score": 60,
-          "band": "Excellent",
-          "subScores": {
-            "temperature": 56.8,
-            "wetness": 54.2,
-            "humidity": 36,
-            "wind": 98.8
-          },
-          "overridesApplied": [],
-          "at": "2026-12-09T11:00",
-          "raw": {
-            "temp": -0.8,
-            "humidity": 82,
-            "windKmh": 10.4,
-            "windGustKmh": 27.7,
-            "precipMm": 0,
-            "visibilityM": 9960,
-            "weatherCode": 3
-          }
-        },
-        "+12h": {
-          "score": 15,
-          "band": "Poor",
-          "subScores": {
-            "temperature": 58,
-            "wetness": 51.7,
-            "humidity": 16,
-            "wind": 91.2
-          },
-          "overridesApplied": [
-            "verglas_risk"
-          ],
-          "at": "2026-12-09T17:00",
-          "raw": {
-            "temp": -0.5,
-            "humidity": 91,
-            "windKmh": 9.4,
-            "windGustKmh": 22.3,
-            "precipMm": 0,
-            "visibilityM": 6640,
-            "weatherCode": 3
-          }
-        }
-      },
-      "raw": {
-        "temp": -0.9,
-        "feelsLike": -5.6,
-        "humidity": 87,
-        "windKmh": 15.1,
-        "windGustKmh": 39.2,
-        "precipMm": 0,
-        "visibilityM": 28900,
-        "weatherCode": 3,
-        "hoursSinceRain": 8,
-        "observedAt": "2026-12-09T05:30",
-        "timezone": "Europe/Warsaw"
-      }
-    },
-    "rzedkowice": {
-      "score": 15,
-      "band": "Poor",
-      "subScores": {
-        "temperature": 56,
-        "wetness": 36.7,
-        "humidity": 22,
-        "wind": 100
-      },
-      "overridesApplied": [
-        "verglas_risk"
-      ],
-      "predictions": {
-        "+3h": {
-          "score": 15,
-          "band": "Poor",
-          "subScores": {
-            "temperature": 54.4,
-            "wetness": 46.7,
-            "humidity": 22,
-            "wind": 98.8
-          },
-          "overridesApplied": [
-            "verglas_risk"
-          ],
-          "at": "2026-12-09T08:00",
-          "raw": {
-            "temp": -1.4,
-            "humidity": 89,
-            "windKmh": 13,
-            "windGustKmh": 27.7,
-            "precipMm": 0,
-            "visibilityM": 7100,
-            "weatherCode": 3
-          }
-        },
-        "+6h": {
-          "score": 58,
-          "band": "Good",
-          "subScores": {
-            "temperature": 55.2,
-            "wetness": 54.2,
-            "humidity": 30,
-            "wind": 98.8
-          },
-          "overridesApplied": [],
-          "at": "2026-12-09T11:00",
-          "raw": {
-            "temp": -1.2,
-            "humidity": 85,
-            "windKmh": 12.6,
-            "windGustKmh": 27.7,
-            "precipMm": 0,
-            "visibilityM": 8720,
-            "weatherCode": 3
-          }
-        },
-        "+12h": {
-          "score": 15,
-          "band": "Poor",
-          "subScores": {
-            "temperature": 57.2,
-            "wetness": 0,
-            "humidity": 8,
-            "wind": 89.7
-          },
-          "overridesApplied": [
-            "precipitating_now",
-            "verglas_risk"
-          ],
-          "at": "2026-12-09T17:00",
-          "raw": {
-            "temp": -0.7,
-            "humidity": 93,
-            "windKmh": 6.8,
-            "windGustKmh": 21.2,
-            "precipMm": 0.1,
-            "visibilityM": 4440,
-            "weatherCode": 71
-          }
-        }
-      },
-      "raw": {
-        "temp": -1,
-        "feelsLike": -5.7,
-        "humidity": 89,
-        "windKmh": 15.1,
-        "windGustKmh": 35.3,
-        "precipMm": 0,
-        "visibilityM": 28480,
-        "weatherCode": 3,
-        "hoursSinceRain": 8,
-        "observedAt": "2026-12-09T05:30",
-        "timezone": "Europe/Warsaw"
-      }
-    },
-    "dolina-bedkowska": {
-      "score": 51,
-      "band": "Good",
-      "subScores": {
-        "temperature": 52.4,
-        "wetness": 36.7,
-        "humidity": 24,
-        "wind": 100
-      },
-      "overridesApplied": [],
-      "predictions": {
-        "+3h": {
-          "score": 54,
-          "band": "Good",
-          "subScores": {
-            "temperature": 52,
-            "wetness": 46.7,
-            "humidity": 22,
-            "wind": 100
-          },
-          "overridesApplied": [],
-          "at": "2026-12-09T08:00",
-          "raw": {
-            "temp": -2,
-            "humidity": 89,
-            "windKmh": 14,
-            "windGustKmh": 34.2,
-            "precipMm": 0,
-            "visibilityM": 6940,
-            "weatherCode": 3
-          }
-        },
-        "+6h": {
-          "score": 58,
-          "band": "Good",
-          "subScores": {
-            "temperature": 52,
-            "wetness": 54.2,
-            "humidity": 36,
-            "wind": 100
-          },
-          "overridesApplied": [],
-          "at": "2026-12-09T11:00",
-          "raw": {
-            "temp": -2,
-            "humidity": 82,
-            "windKmh": 12.6,
-            "windGustKmh": 34.2,
-            "precipMm": 0,
-            "visibilityM": 10040,
-            "weatherCode": 3
-          }
-        },
-        "+12h": {
-          "score": 15,
-          "band": "Poor",
-          "subScores": {
-            "temperature": 55.2,
-            "wetness": 59.7,
-            "humidity": 4,
-            "wind": 87.2
-          },
-          "overridesApplied": [
-            "verglas_risk"
-          ],
-          "at": "2026-12-09T17:00",
-          "raw": {
-            "temp": -1.2,
-            "humidity": 94,
-            "windKmh": 5.4,
-            "windGustKmh": 19.4,
-            "precipMm": 0,
-            "visibilityM": 4720,
-            "weatherCode": 3
-          }
-        }
-      },
-      "raw": {
-        "temp": -1.9,
-        "feelsLike": -6.7,
-        "humidity": 88,
-        "windKmh": 14.8,
-        "windGustKmh": 38.9,
-        "precipMm": 0,
-        "visibilityM": 29040,
-        "weatherCode": 3,
-        "hoursSinceRain": 8,
-        "observedAt": "2026-12-09T05:30",
-        "timezone": "Europe/Warsaw"
-      }
-    },
-    "mirow": {
-      "score": 15,
-      "band": "Poor",
-      "subScores": {
-        "temperature": 55.6,
-        "wetness": 36.7,
-        "humidity": 24,
-        "wind": 100
-      },
-      "overridesApplied": [
-        "verglas_risk"
-      ],
-      "predictions": {
-        "+3h": {
-          "score": 15,
-          "band": "Poor",
-          "subScores": {
-            "temperature": 53.6,
-            "wetness": 46.7,
-            "humidity": 24,
-            "wind": 99.8
-          },
-          "overridesApplied": [
-            "verglas_risk"
-          ],
-          "at": "2026-12-09T08:00",
-          "raw": {
-            "temp": -1.6,
-            "humidity": 88,
-            "windKmh": 18,
-            "windGustKmh": 28.4,
-            "precipMm": 0,
-            "visibilityM": 7380,
-            "weatherCode": 3
-          }
-        },
-        "+6h": {
-          "score": 58,
-          "band": "Good",
-          "subScores": {
-            "temperature": 55.6,
-            "wetness": 54.2,
-            "humidity": 32,
-            "wind": 96.8
-          },
-          "overridesApplied": [],
-          "at": "2026-12-09T11:00",
-          "raw": {
-            "temp": -1.1,
-            "humidity": 84,
-            "windKmh": 15.1,
-            "windGustKmh": 26.3,
-            "precipMm": 0,
-            "visibilityM": 9080,
-            "weatherCode": 3
-          }
-        },
-        "+12h": {
-          "score": 15,
-          "band": "Poor",
-          "subScores": {
-            "temperature": 55.6,
-            "wetness": 59.7,
-            "humidity": 12,
-            "wind": 86.2
-          },
-          "overridesApplied": [
-            "verglas_risk"
-          ],
-          "at": "2026-12-09T17:00",
-          "raw": {
-            "temp": -1.1,
-            "humidity": 92,
-            "windKmh": 12.6,
-            "windGustKmh": 18.7,
-            "precipMm": 0,
-            "visibilityM": 5660,
-            "weatherCode": 3
-          }
-        }
-      },
-      "raw": {
-        "temp": -1.1,
-        "feelsLike": -6.7,
-        "humidity": 88,
-        "windKmh": 20.9,
-        "windGustKmh": 36.4,
-        "precipMm": 0,
-        "visibilityM": 28560,
-        "weatherCode": 3,
-        "hoursSinceRain": 8,
-        "observedAt": "2026-12-09T05:30",
-        "timezone": "Europe/Warsaw"
-      }
-    },
-    "toczek": {
-      "score": 15,
-      "band": "Poor",
-      "subScores": {
-        "temperature": 45.6,
-        "wetness": 54.2,
-        "humidity": 16,
-        "wind": 94.7
-      },
-      "overridesApplied": [
-        "wet_sensitive_rock",
-        "verglas_risk"
-      ],
-      "predictions": {
-        "+3h": {
-          "score": 15,
-          "band": "Poor",
-          "subScores": {
-            "temperature": 52.4,
+            "temperature": 58.4,
             "wetness": 0,
             "humidity": 0,
-            "wind": 94.3
-          },
-          "overridesApplied": [
-            "precipitating_now",
-            "wet_sensitive_rock",
-            "verglas_risk"
-          ],
-          "at": "2026-12-09T08:00",
-          "raw": {
-            "temp": -1.9,
-            "humidity": 97,
-            "windKmh": 16.2,
-            "windGustKmh": 24.5,
-            "precipMm": 0,
-            "visibilityM": 360,
-            "weatherCode": 77
-          }
-        },
-        "+6h": {
-          "score": 15,
-          "band": "Poor",
-          "subScores": {
-            "temperature": 57.6,
-            "wetness": 0,
-            "humidity": 16,
-            "wind": 100
-          },
-          "overridesApplied": [
-            "precipitating_now",
-            "wet_sensitive_rock",
-            "verglas_risk"
-          ],
-          "at": "2026-12-09T11:00",
-          "raw": {
-            "temp": -0.6,
-            "humidity": 91,
-            "windKmh": 22.8,
-            "windGustKmh": 33.8,
-            "precipMm": 0,
-            "visibilityM": 480,
-            "weatherCode": 77
-          }
-        },
-        "+12h": {
-          "score": 15,
-          "band": "Poor",
-          "subScores": {
-            "temperature": 55.2,
-            "wetness": 0,
-            "humidity": 12,
-            "wind": 100
-          },
-          "overridesApplied": [
-            "precipitating_now",
-            "wet_sensitive_rock",
-            "verglas_risk"
-          ],
-          "at": "2026-12-09T17:00",
-          "raw": {
-            "temp": -1.2,
-            "humidity": 92,
-            "windKmh": 26.8,
-            "windGustKmh": 42.5,
-            "precipMm": 0.6,
-            "visibilityM": 2660,
-            "weatherCode": 71
-          }
-        }
-      },
-      "raw": {
-        "temp": -3.6,
-        "feelsLike": -8.7,
-        "humidity": 91,
-        "windKmh": 16.2,
-        "windGustKmh": 24.8,
-        "precipMm": 0,
-        "visibilityM": 200,
-        "weatherCode": 3,
-        "hoursSinceRain": 14,
-        "observedAt": "2026-12-09T05:30",
-        "timezone": "Europe/Warsaw"
-      }
-    },
-    "adamow": {
-      "score": 25,
-      "band": "Fair",
-      "subScores": {
-        "temperature": 59.6,
-        "wetness": 46.7,
-        "humidity": 34,
-        "wind": 100
-      },
-      "overridesApplied": [
-        "wet_sensitive_rock"
-      ],
-      "predictions": {
-        "+3h": {
-          "score": 25,
-          "band": "Fair",
-          "subScores": {
-            "temperature": 58,
-            "wetness": 54.2,
-            "humidity": 36,
-            "wind": 100
-          },
-          "overridesApplied": [
-            "wet_sensitive_rock"
-          ],
-          "at": "2026-12-09T08:00",
-          "raw": {
-            "temp": -0.5,
-            "humidity": 82,
-            "windKmh": 14.4,
-            "windGustKmh": 38.2,
-            "precipMm": 0,
-            "visibilityM": 10200,
-            "weatherCode": 3
-          }
-        },
-        "+6h": {
-          "score": 25,
-          "band": "Fair",
-          "subScores": {
-            "temperature": 58.8,
-            "wetness": 60.4,
-            "humidity": 40,
-            "wind": 100
-          },
-          "overridesApplied": [
-            "wet_sensitive_rock"
-          ],
-          "at": "2026-12-09T11:00",
-          "raw": {
-            "temp": -0.3,
-            "humidity": 80,
-            "windKmh": 11.2,
-            "windGustKmh": 31,
-            "precipMm": 0,
-            "visibilityM": 11140,
-            "weatherCode": 3
-          }
-        },
-        "+12h": {
-          "score": 25,
-          "band": "Fair",
-          "subScores": {
-            "temperature": 51.2,
-            "wetness": 72.9,
-            "humidity": 30,
-            "wind": 75.1
-          },
-          "overridesApplied": [
-            "wet_sensitive_rock"
-          ],
-          "at": "2026-12-09T17:00",
-          "raw": {
-            "temp": -2.2,
-            "humidity": 85,
-            "windKmh": 5.4,
-            "windGustKmh": 10.8,
-            "precipMm": 0,
-            "visibilityM": 8940,
-            "weatherCode": 3
-          }
-        }
-      },
-      "raw": {
-        "temp": -0.1,
-        "feelsLike": -5,
-        "humidity": 83,
-        "windKmh": 16.9,
-        "windGustKmh": 43.6,
-        "precipMm": 0,
-        "visibilityM": 29900,
-        "weatherCode": 3,
-        "hoursSinceRain": 11,
-        "observedAt": "2026-12-09T05:30",
-        "timezone": "Europe/Warsaw"
-      }
-    },
-    "weissenstein": {
-      "score": 15,
-      "band": "Poor",
-      "subScores": {
-        "temperature": 54.8,
-        "wetness": 0,
-        "humidity": 12,
-        "wind": 86.2
-      },
-      "overridesApplied": [
-        "precipitating_now",
-        "verglas_risk"
-      ],
-      "predictions": {
-        "+3h": {
-          "score": 15,
-          "band": "Poor",
-          "subScores": {
-            "temperature": 53.6,
-            "wetness": 0,
-            "humidity": 8,
             "wind": 88.7
           },
           "overridesApplied": [
             "precipitating_now",
             "verglas_risk"
           ],
-          "at": "2026-12-09T08:00",
+          "at": "2026-12-09T22:00",
           "raw": {
-            "temp": -1.6,
-            "humidity": 93,
-            "windKmh": 8.5,
+            "temp": -0.4,
+            "humidity": 95,
+            "windKmh": 9.4,
             "windGustKmh": 20.5,
-            "precipMm": 0,
-            "visibilityM": 3380,
+            "precipMm": 0.1,
+            "visibilityM": 1780,
             "weatherCode": 71
           }
         },
         "+6h": {
-          "score": 15,
-          "band": "Poor",
+          "score": 20,
+          "band": "Fair",
           "subScores": {
-            "temperature": 56,
+            "temperature": 60,
             "wetness": 0,
-            "humidity": 16,
-            "wind": 92.2
+            "humidity": 0,
+            "wind": 86.7
           },
           "overridesApplied": [
-            "precipitating_now",
-            "verglas_risk"
+            "precipitating_now"
           ],
-          "at": "2026-12-09T11:00",
+          "at": "2026-12-10T01:00",
           "raw": {
-            "temp": -1,
-            "humidity": 91,
-            "windKmh": 10.6,
-            "windGustKmh": 23,
-            "precipMm": 0.8,
-            "visibilityM": 3080,
+            "temp": 0,
+            "humidity": 96,
+            "windKmh": 10.1,
+            "windGustKmh": 19.1,
+            "precipMm": 0.2,
+            "visibilityM": 1840,
             "weatherCode": 71
           }
         },
@@ -1228,351 +567,48 @@
           "subScores": {
             "temperature": 60.8,
             "wetness": 0,
-            "humidity": 8,
-            "wind": 96.3
+            "humidity": 0,
+            "wind": 86.7
           },
           "overridesApplied": [
             "precipitating_now"
           ],
-          "at": "2026-12-09T17:00",
+          "at": "2026-12-10T07:00",
           "raw": {
             "temp": 0.2,
-            "humidity": 93,
-            "windKmh": 12,
-            "windGustKmh": 25.9,
-            "precipMm": 0.4,
-            "visibilityM": 2540,
-            "weatherCode": 71
-          }
-        }
-      },
-      "raw": {
-        "temp": -1.3,
-        "feelsLike": -4.9,
-        "humidity": 92,
-        "windKmh": 8.3,
-        "windGustKmh": 18.7,
-        "precipMm": 0.1,
-        "visibilityM": 6080,
-        "weatherCode": 71,
-        "hoursSinceRain": 0,
-        "observedAt": "2026-12-09T05:30",
-        "timezone": "Europe/Berlin"
-      }
-    },
-    "krottenseer-turm": {
-      "score": 15,
-      "band": "Poor",
-      "subScores": {
-        "temperature": 56.8,
-        "wetness": 0,
-        "humidity": 0,
-        "wind": 97.8
-      },
-      "overridesApplied": [
-        "precipitating_now",
-        "verglas_risk"
-      ],
-      "predictions": {
-        "+3h": {
-          "score": 15,
-          "band": "Poor",
-          "subScores": {
-            "temperature": 56,
-            "wetness": 0,
-            "humidity": 0,
-            "wind": 94.7
-          },
-          "overridesApplied": [
-            "precipitating_now",
-            "verglas_risk"
-          ],
-          "at": "2026-12-09T08:00",
-          "raw": {
-            "temp": -1,
             "humidity": 97,
-            "windKmh": 11.4,
-            "windGustKmh": 24.8,
-            "precipMm": 0.1,
-            "visibilityM": 2940,
-            "weatherCode": 71
-          }
-        },
-        "+6h": {
-          "score": 15,
-          "band": "Poor",
-          "subScores": {
-            "temperature": 58,
-            "wetness": 0,
-            "humidity": 0,
-            "wind": 100
-          },
-          "overridesApplied": [
-            "precipitating_now",
-            "verglas_risk"
-          ],
-          "at": "2026-12-09T11:00",
-          "raw": {
-            "temp": -0.5,
-            "humidity": 95,
-            "windKmh": 16.4,
-            "windGustKmh": 34.6,
-            "precipMm": 0.4,
-            "visibilityM": 2620,
-            "weatherCode": 71
-          }
-        },
-        "+12h": {
-          "score": 20,
-          "band": "Fair",
-          "subScores": {
-            "temperature": 63.2,
-            "wetness": 0,
-            "humidity": 0,
-            "wind": 100
-          },
-          "overridesApplied": [
-            "precipitating_now"
-          ],
-          "at": "2026-12-09T17:00",
-          "raw": {
-            "temp": 0.8,
-            "humidity": 97,
-            "windKmh": 17.4,
-            "windGustKmh": 37.1,
-            "precipMm": 0.4,
-            "visibilityM": 1760,
-            "weatherCode": 71
-          }
-        }
-      },
-      "raw": {
-        "temp": -0.8,
-        "feelsLike": -5,
-        "humidity": 96,
-        "windKmh": 12.4,
-        "windGustKmh": 27,
-        "precipMm": 0.1,
-        "visibilityM": 5440,
-        "weatherCode": 71,
-        "hoursSinceRain": 0,
-        "observedAt": "2026-12-09T05:30",
-        "timezone": "Europe/Berlin"
-      }
-    },
-    "waldkopf-egloffstein": {
-      "score": 15,
-      "band": "Poor",
-      "subScores": {
-        "temperature": 49.6,
-        "wetness": 0,
-        "humidity": 0,
-        "wind": 100
-      },
-      "overridesApplied": [
-        "precipitating_now",
-        "verglas_risk"
-      ],
-      "predictions": {
-        "+3h": {
-          "score": 15,
-          "band": "Poor",
-          "subScores": {
-            "temperature": 50,
-            "wetness": 0,
-            "humidity": 0,
-            "wind": 98.8
-          },
-          "overridesApplied": [
-            "precipitating_now",
-            "verglas_risk"
-          ],
-          "at": "2026-12-09T08:00",
-          "raw": {
-            "temp": -2.5,
-            "humidity": 100,
-            "windKmh": 11.8,
-            "windGustKmh": 27.7,
-            "precipMm": 0,
-            "visibilityM": 3460,
-            "weatherCode": 71
-          }
-        },
-        "+6h": {
-          "score": 15,
-          "band": "Poor",
-          "subScores": {
-            "temperature": 51.6,
-            "wetness": 0,
-            "humidity": 0,
-            "wind": 100
-          },
-          "overridesApplied": [
-            "precipitating_now",
-            "verglas_risk"
-          ],
-          "at": "2026-12-09T11:00",
-          "raw": {
-            "temp": -2.1,
-            "humidity": 99,
-            "windKmh": 15.3,
-            "windGustKmh": 33.1,
-            "precipMm": 0.5,
-            "visibilityM": 2160,
-            "weatherCode": 71
-          }
-        },
-        "+12h": {
-          "score": 15,
-          "band": "Poor",
-          "subScores": {
-            "temperature": 56,
-            "wetness": 0,
-            "humidity": 0,
-            "wind": 100
-          },
-          "overridesApplied": [
-            "precipitating_now",
-            "verglas_risk"
-          ],
-          "at": "2026-12-09T17:00",
-          "raw": {
-            "temp": -1,
-            "humidity": 100,
-            "windKmh": 15,
-            "windGustKmh": 38.5,
-            "precipMm": 0.5,
+            "windKmh": 9.7,
+            "windGustKmh": 19.1,
+            "precipMm": 0.2,
             "visibilityM": 1680,
             "weatherCode": 71
           }
         }
       },
       "raw": {
-        "temp": -2.6,
-        "feelsLike": -6.8,
-        "humidity": 100,
-        "windKmh": 11.4,
-        "windGustKmh": 29.9,
+        "temp": -0.7,
+        "feelsLike": -4.7,
+        "humidity": 95,
+        "windKmh": 11.2,
+        "windGustKmh": 20.9,
         "precipMm": 0,
-        "visibilityM": 4640,
-        "weatherCode": 71,
-        "hoursSinceRain": 0,
-        "observedAt": "2026-12-09T05:30",
-        "timezone": "Europe/Berlin"
+        "visibilityM": 4000,
+        "weatherCode": 3,
+        "hoursSinceRain": 22,
+        "observedAt": "2026-12-09T19:45",
+        "timezone": "Europe/Warsaw"
       }
     },
-    "obertrubach": {
+    "morsko": {
       "score": 15,
       "band": "Poor",
       "subScores": {
-        "temperature": 50,
-        "wetness": 0,
-        "humidity": 0,
-        "wind": 99.8
-      },
-      "overridesApplied": [
-        "precipitating_now",
-        "verglas_risk"
-      ],
-      "predictions": {
-        "+3h": {
-          "score": 15,
-          "band": "Poor",
-          "subScores": {
-            "temperature": 49.6,
-            "wetness": 0,
-            "humidity": 0,
-            "wind": 95.3
-          },
-          "overridesApplied": [
-            "precipitating_now",
-            "verglas_risk"
-          ],
-          "at": "2026-12-09T08:00",
-          "raw": {
-            "temp": -2.6,
-            "humidity": 100,
-            "windKmh": 11.9,
-            "windGustKmh": 25.2,
-            "precipMm": 0,
-            "visibilityM": 3460,
-            "weatherCode": 71
-          }
-        },
-        "+6h": {
-          "score": 15,
-          "band": "Poor",
-          "subScores": {
-            "temperature": 52,
-            "wetness": 0,
-            "humidity": 0,
-            "wind": 100
-          },
-          "overridesApplied": [
-            "precipitating_now",
-            "verglas_risk"
-          ],
-          "at": "2026-12-09T11:00",
-          "raw": {
-            "temp": -2,
-            "humidity": 97,
-            "windKmh": 15.4,
-            "windGustKmh": 33.8,
-            "precipMm": 0.4,
-            "visibilityM": 2160,
-            "weatherCode": 71
-          }
-        },
-        "+12h": {
-          "score": 15,
-          "band": "Poor",
-          "subScores": {
-            "temperature": 56.8,
-            "wetness": 0,
-            "humidity": 0,
-            "wind": 100
-          },
-          "overridesApplied": [
-            "precipitating_now",
-            "verglas_risk"
-          ],
-          "at": "2026-12-09T17:00",
-          "raw": {
-            "temp": -0.8,
-            "humidity": 98,
-            "windKmh": 18.3,
-            "windGustKmh": 43.9,
-            "precipMm": 0.5,
-            "visibilityM": 1680,
-            "weatherCode": 71
-          }
-        }
-      },
-      "raw": {
-        "temp": -2.5,
-        "feelsLike": -6.7,
-        "humidity": 98,
-        "windKmh": 11.3,
-        "windGustKmh": 28.4,
-        "precipMm": 0,
-        "visibilityM": 4640,
-        "weatherCode": 71,
-        "hoursSinceRain": 0,
-        "observedAt": "2026-12-09T05:30",
-        "timezone": "Europe/Berlin"
-      }
-    },
-    "houbirg": {
-      "score": 15,
-      "band": "Poor",
-      "subScores": {
-        "temperature": 56.4,
-        "wetness": 0,
+        "temperature": 57.6,
+        "wetness": 55.8,
         "humidity": 4,
-        "wind": 95.8
+        "wind": 91.2
       },
       "overridesApplied": [
-        "precipitating_now",
         "verglas_risk"
       ],
       "predictions": {
@@ -1580,47 +616,46 @@
           "score": 15,
           "band": "Poor",
           "subScores": {
-            "temperature": 56,
+            "temperature": 59.2,
             "wetness": 0,
-            "humidity": 0,
-            "wind": 93.7
+            "humidity": 4,
+            "wind": 90.2
           },
           "overridesApplied": [
             "precipitating_now",
             "verglas_risk"
           ],
-          "at": "2026-12-09T08:00",
+          "at": "2026-12-09T22:00",
           "raw": {
-            "temp": -1,
-            "humidity": 95,
-            "windKmh": 11.3,
-            "windGustKmh": 24.1,
-            "precipMm": 0,
-            "visibilityM": 2460,
+            "temp": -0.2,
+            "humidity": 94,
+            "windKmh": 7.9,
+            "windGustKmh": 21.6,
+            "precipMm": 0.1,
+            "visibilityM": 2200,
             "weatherCode": 71
           }
         },
         "+6h": {
-          "score": 15,
-          "band": "Poor",
+          "score": 20,
+          "band": "Fair",
           "subScores": {
-            "temperature": 58,
+            "temperature": 60.8,
             "wetness": 0,
-            "humidity": 12,
-            "wind": 100
+            "humidity": 0,
+            "wind": 87.2
           },
           "overridesApplied": [
-            "precipitating_now",
-            "verglas_risk"
+            "precipitating_now"
           ],
-          "at": "2026-12-09T11:00",
+          "at": "2026-12-10T01:00",
           "raw": {
-            "temp": -0.5,
-            "humidity": 92,
-            "windKmh": 15,
-            "windGustKmh": 32,
-            "precipMm": 0.5,
-            "visibilityM": 2520,
+            "temp": 0.2,
+            "humidity": 95,
+            "windKmh": 8.3,
+            "windGustKmh": 19.4,
+            "precipMm": 0.2,
+            "visibilityM": 2160,
             "weatherCode": 71
           }
         },
@@ -1628,143 +663,350 @@
           "score": 20,
           "band": "Fair",
           "subScores": {
-            "temperature": 63.6,
+            "temperature": 61.2,
             "wetness": 0,
             "humidity": 0,
-            "wind": 100
+            "wind": 85.8
           },
           "overridesApplied": [
             "precipitating_now"
           ],
-          "at": "2026-12-09T17:00",
+          "at": "2026-12-10T07:00",
           "raw": {
-            "temp": 0.9,
-            "humidity": 95,
-            "windKmh": 17.9,
-            "windGustKmh": 36.7,
-            "precipMm": 0.6,
-            "visibilityM": 1560,
-            "weatherCode": 61
+            "temp": 0.3,
+            "humidity": 96,
+            "windKmh": 7.9,
+            "windGustKmh": 18.4,
+            "precipMm": 0.1,
+            "visibilityM": 1920,
+            "weatherCode": 71
           }
         }
       },
       "raw": {
-        "temp": -0.9,
-        "feelsLike": -5,
+        "temp": -0.6,
+        "feelsLike": -4.3,
         "humidity": 94,
-        "windKmh": 11.7,
-        "windGustKmh": 25.6,
-        "precipMm": 0.1,
-        "visibilityM": 3180,
-        "weatherCode": 71,
-        "hoursSinceRain": 0,
-        "observedAt": "2026-12-09T05:30",
-        "timezone": "Europe/Berlin"
+        "windKmh": 9.7,
+        "windGustKmh": 22.3,
+        "precipMm": 0,
+        "visibilityM": 4980,
+        "weatherCode": 3,
+        "hoursSinceRain": 22,
+        "observedAt": "2026-12-09T19:45",
+        "timezone": "Europe/Warsaw"
       }
     },
-    "lubonice": {
-      "score": 59,
-      "band": "Good",
+    "rzedkowice": {
+      "score": 15,
+      "band": "Poor",
       "subScores": {
-        "temperature": 60,
-        "wetness": 70.8,
-        "humidity": 16,
-        "wind": 80.2
+        "temperature": 58,
+        "wetness": 55.8,
+        "humidity": 0,
+        "wind": 82.1
       },
-      "overridesApplied": [],
+      "overridesApplied": [
+        "verglas_risk"
+      ],
       "predictions": {
         "+3h": {
+          "score": 15,
+          "band": "Poor",
+          "subScores": {
+            "temperature": 58.4,
+            "wetness": 0,
+            "humidity": 0,
+            "wind": 84.2
+          },
+          "overridesApplied": [
+            "precipitating_now",
+            "verglas_risk"
+          ],
+          "at": "2026-12-09T22:00",
+          "raw": {
+            "temp": -0.4,
+            "humidity": 97,
+            "windKmh": 6.8,
+            "windGustKmh": 17.3,
+            "precipMm": 0.2,
+            "visibilityM": 1340,
+            "weatherCode": 71
+          }
+        },
+        "+6h": {
           "score": 15,
           "band": "Poor",
           "subScores": {
             "temperature": 59.6,
-            "wetness": 76,
-            "humidity": 12,
-            "wind": 79.2
+            "wetness": 0,
+            "humidity": 0,
+            "wind": 82.1
           },
           "overridesApplied": [
+            "precipitating_now",
             "verglas_risk"
           ],
-          "at": "2026-12-09T08:00",
+          "at": "2026-12-10T01:00",
           "raw": {
             "temp": -0.1,
-            "humidity": 92,
-            "windKmh": 6.2,
-            "windGustKmh": 13.7,
-            "precipMm": 0,
-            "visibilityM": 19180,
-            "weatherCode": 3
+            "humidity": 98,
+            "windKmh": 7.6,
+            "windGustKmh": 15.8,
+            "precipMm": 0.2,
+            "visibilityM": 1280,
+            "weatherCode": 71
+          }
+        },
+        "+12h": {
+          "score": 20,
+          "band": "Fair",
+          "subScores": {
+            "temperature": 60.4,
+            "wetness": 0,
+            "humidity": 0,
+            "wind": 84.2
+          },
+          "overridesApplied": [
+            "precipitating_now"
+          ],
+          "at": "2026-12-10T07:00",
+          "raw": {
+            "temp": 0.1,
+            "humidity": 99,
+            "windKmh": 8.3,
+            "windGustKmh": 17.3,
+            "precipMm": 0.3,
+            "visibilityM": 1140,
+            "weatherCode": 71
+          }
+        }
+      },
+      "raw": {
+        "temp": -0.5,
+        "feelsLike": -3.9,
+        "humidity": 96,
+        "windKmh": 7.6,
+        "windGustKmh": 15.8,
+        "precipMm": 0,
+        "visibilityM": 2260,
+        "weatherCode": 3,
+        "hoursSinceRain": 22,
+        "observedAt": "2026-12-09T19:45",
+        "timezone": "Europe/Warsaw"
+      }
+    },
+    "dolina-bedkowska": {
+      "score": 15,
+      "band": "Poor",
+      "subScores": {
+        "temperature": 52.4,
+        "wetness": 70.8,
+        "humidity": 0,
+        "wind": 70
+      },
+      "overridesApplied": [
+        "precipitating_now",
+        "verglas_risk"
+      ],
+      "predictions": {
+        "+3h": {
+          "score": 15,
+          "band": "Poor",
+          "subScores": {
+            "temperature": 53.2,
+            "wetness": 0,
+            "humidity": 0,
+            "wind": 70
+          },
+          "overridesApplied": [
+            "precipitating_now",
+            "verglas_risk"
+          ],
+          "at": "2026-12-09T22:00",
+          "raw": {
+            "temp": -1.7,
+            "humidity": 98,
+            "windKmh": 1.4,
+            "windGustKmh": 6.5,
+            "precipMm": 0.3,
+            "visibilityM": 1180,
+            "weatherCode": 73
           }
         },
         "+6h": {
-          "score": 65,
-          "band": "Excellent",
+          "score": 15,
+          "band": "Poor",
           "subScores": {
-            "temperature": 65.2,
-            "wetness": 79.2,
-            "humidity": 26,
-            "wind": 79.6
+            "temperature": 54.4,
+            "wetness": 0,
+            "humidity": 0,
+            "wind": 70
           },
-          "overridesApplied": [],
-          "at": "2026-12-09T11:00",
+          "overridesApplied": [
+            "precipitating_now",
+            "verglas_risk"
+          ],
+          "at": "2026-12-10T01:00",
           "raw": {
-            "temp": 1.3,
-            "humidity": 87,
-            "windKmh": 6.6,
-            "windGustKmh": 14,
-            "precipMm": 0,
-            "visibilityM": 26800,
-            "weatherCode": 2
+            "temp": -1.4,
+            "humidity": 100,
+            "windKmh": 2.5,
+            "windGustKmh": 6.8,
+            "precipMm": 0.2,
+            "visibilityM": 1120,
+            "weatherCode": 71
           }
         },
         "+12h": {
           "score": 15,
           "band": "Poor",
           "subScores": {
-            "temperature": 56.4,
-            "wetness": 85.4,
-            "humidity": 8,
-            "wind": 82.7
+            "temperature": 57.6,
+            "wetness": 0,
+            "humidity": 0,
+            "wind": 84.6
           },
           "overridesApplied": [
+            "precipitating_now",
             "verglas_risk"
           ],
-          "at": "2026-12-09T17:00",
+          "at": "2026-12-10T07:00",
           "raw": {
-            "temp": -0.9,
-            "humidity": 93,
-            "windKmh": 7.9,
-            "windGustKmh": 16.2,
-            "precipMm": 0,
-            "visibilityM": 27460,
-            "weatherCode": 3
+            "temp": -0.6,
+            "humidity": 99,
+            "windKmh": 7.2,
+            "windGustKmh": 17.6,
+            "precipMm": 0.2,
+            "visibilityM": 1180,
+            "weatherCode": 71
           }
         }
       },
       "raw": {
-        "temp": 0,
-        "feelsLike": -3.4,
-        "humidity": 91,
-        "windKmh": 6.9,
-        "windGustKmh": 14.4,
-        "precipMm": 0,
-        "visibilityM": 26380,
-        "weatherCode": 2,
+        "temp": -1.9,
+        "feelsLike": -4.8,
+        "humidity": 95,
+        "windKmh": 2.9,
+        "windGustKmh": 6.5,
+        "precipMm": 0.05,
+        "visibilityM": 2260,
+        "weatherCode": 71,
         "hoursSinceRain": 22,
-        "observedAt": "2026-12-09T05:30",
+        "observedAt": "2026-12-09T19:45",
         "timezone": "Europe/Warsaw"
       }
     },
-    "batorowek": {
+    "mirow": {
       "score": 15,
       "band": "Poor",
       "subScores": {
-        "temperature": 42,
-        "wetness": 54.2,
-        "humidity": 0,
+        "temperature": 55.2,
+        "wetness": 55.8,
+        "humidity": 4,
+        "wind": 96.8
+      },
+      "overridesApplied": [
+        "verglas_risk"
+      ],
+      "predictions": {
+        "+3h": {
+          "score": 15,
+          "band": "Poor",
+          "subScores": {
+            "temperature": 58,
+            "wetness": 0,
+            "humidity": 0,
+            "wind": 92.2
+          },
+          "overridesApplied": [
+            "precipitating_now",
+            "verglas_risk"
+          ],
+          "at": "2026-12-09T22:00",
+          "raw": {
+            "temp": -0.5,
+            "humidity": 95,
+            "windKmh": 14.4,
+            "windGustKmh": 23,
+            "precipMm": 0.1,
+            "visibilityM": 2380,
+            "weatherCode": 71
+          }
+        },
+        "+6h": {
+          "score": 15,
+          "band": "Poor",
+          "subScores": {
+            "temperature": 59.6,
+            "wetness": 0,
+            "humidity": 0,
+            "wind": 86.2
+          },
+          "overridesApplied": [
+            "precipitating_now",
+            "verglas_risk"
+          ],
+          "at": "2026-12-10T01:00",
+          "raw": {
+            "temp": -0.1,
+            "humidity": 95,
+            "windKmh": 12.6,
+            "windGustKmh": 18.7,
+            "precipMm": 0.1,
+            "visibilityM": 2220,
+            "weatherCode": 71
+          }
+        },
+        "+12h": {
+          "score": 20,
+          "band": "Fair",
+          "subScores": {
+            "temperature": 60,
+            "wetness": 0,
+            "humidity": 0,
+            "wind": 82.1
+          },
+          "overridesApplied": [
+            "precipitating_now"
+          ],
+          "at": "2026-12-10T07:00",
+          "raw": {
+            "temp": 0,
+            "humidity": 96,
+            "windKmh": 10.8,
+            "windGustKmh": 15.8,
+            "precipMm": 0.1,
+            "visibilityM": 2080,
+            "weatherCode": 71
+          }
+        }
+      },
+      "raw": {
+        "temp": -1.2,
+        "feelsLike": -6.3,
+        "humidity": 94,
+        "windKmh": 18,
+        "windGustKmh": 26.3,
+        "precipMm": 0,
+        "visibilityM": 5120,
+        "weatherCode": 3,
+        "hoursSinceRain": 22,
+        "observedAt": "2026-12-09T19:45",
+        "timezone": "Europe/Warsaw"
+      }
+    },
+    "toczek": {
+      "score": 15,
+      "band": "Poor",
+      "subScores": {
+        "temperature": 55.6,
+        "wetness": 0,
+        "humidity": 4,
         "wind": 100
       },
       "overridesApplied": [
+        "precipitating_now",
         "wet_sensitive_rock",
         "verglas_risk"
       ],
@@ -1773,7 +1015,7 @@
           "score": 15,
           "band": "Poor",
           "subScores": {
-            "temperature": 47.2,
+            "temperature": 56,
             "wetness": 0,
             "humidity": 0,
             "wind": 100
@@ -1783,79 +1025,864 @@
             "wet_sensitive_rock",
             "verglas_risk"
           ],
-          "at": "2026-12-09T08:00",
+          "at": "2026-12-09T22:00",
           "raw": {
-            "temp": -3.2,
-            "humidity": 100,
-            "windKmh": 15.7,
-            "windGustKmh": 37.8,
-            "precipMm": 0,
-            "visibilityM": 360,
-            "weatherCode": 77
+            "temp": -1,
+            "humidity": 95,
+            "windKmh": 21.1,
+            "windGustKmh": 34.2,
+            "precipMm": 0.5,
+            "visibilityM": 1100,
+            "weatherCode": 71
           }
         },
         "+6h": {
           "score": 15,
           "band": "Poor",
           "subScores": {
-            "temperature": 51.2,
+            "temperature": 58.4,
             "wetness": 0,
-            "humidity": 0,
-            "wind": 95.4
+            "humidity": 4,
+            "wind": 100
           },
           "overridesApplied": [
             "precipitating_now",
             "wet_sensitive_rock",
             "verglas_risk"
           ],
-          "at": "2026-12-09T11:00",
+          "at": "2026-12-10T01:00",
           "raw": {
-            "temp": -2.2,
+            "temp": -0.4,
+            "humidity": 94,
+            "windKmh": 21.1,
+            "windGustKmh": 32.4,
+            "precipMm": 0.4,
+            "visibilityM": 3060,
+            "weatherCode": 85
+          }
+        },
+        "+12h": {
+          "score": 20,
+          "band": "Fair",
+          "subScores": {
+            "temperature": 62.4,
+            "wetness": 0,
+            "humidity": 0,
+            "wind": 100
+          },
+          "overridesApplied": [
+            "precipitating_now",
+            "wet_sensitive_rock"
+          ],
+          "at": "2026-12-10T07:00",
+          "raw": {
+            "temp": 0.6,
             "humidity": 98,
-            "windKmh": 22.1,
-            "windGustKmh": 53.3,
+            "windKmh": 19.6,
+            "windGustKmh": 31,
+            "precipMm": 0.3,
+            "visibilityM": 420,
+            "weatherCode": 53
+          }
+        }
+      },
+      "raw": {
+        "temp": -1.1,
+        "feelsLike": -6.8,
+        "humidity": 94,
+        "windKmh": 22.2,
+        "windGustKmh": 39.6,
+        "precipMm": 0,
+        "visibilityM": 1020,
+        "weatherCode": 77,
+        "hoursSinceRain": 0,
+        "observedAt": "2026-12-09T19:45",
+        "timezone": "Europe/Warsaw"
+      }
+    },
+    "adamow": {
+      "score": 55,
+      "band": "Good",
+      "subScores": {
+        "temperature": 47.6,
+        "wetness": 76,
+        "humidity": 20,
+        "wind": 71.1
+      },
+      "overridesApplied": [],
+      "predictions": {
+        "+3h": {
+          "score": 15,
+          "band": "Poor",
+          "subScores": {
+            "temperature": 42.4,
+            "wetness": 79.2,
+            "humidity": 4,
+            "wind": 70
+          },
+          "overridesApplied": [
+            "verglas_risk"
+          ],
+          "at": "2026-12-09T22:00",
+          "raw": {
+            "temp": -4.4,
+            "humidity": 94,
+            "windKmh": 3.2,
+            "windGustKmh": 5,
             "precipMm": 0,
-            "visibilityM": 480,
-            "weatherCode": 77
+            "visibilityM": 4600,
+            "weatherCode": 3
+          }
+        },
+        "+6h": {
+          "score": 15,
+          "band": "Poor",
+          "subScores": {
+            "temperature": 46.8,
+            "wetness": 82.3,
+            "humidity": 20,
+            "wind": 71.6
+          },
+          "overridesApplied": [
+            "verglas_risk"
+          ],
+          "at": "2026-12-10T01:00",
+          "raw": {
+            "temp": -3.3,
+            "humidity": 90,
+            "windKmh": 2.2,
+            "windGustKmh": 8.3,
+            "precipMm": 0,
+            "visibilityM": 50000,
+            "weatherCode": 3
           }
         },
         "+12h": {
           "score": 15,
           "band": "Poor",
           "subScores": {
-            "temperature": 50.4,
+            "temperature": 56.8,
+            "wetness": 88.5,
+            "humidity": 0,
+            "wind": 80.2
+          },
+          "overridesApplied": [
+            "verglas_risk"
+          ],
+          "at": "2026-12-10T07:00",
+          "raw": {
+            "temp": -0.8,
+            "humidity": 95,
+            "windKmh": 6.1,
+            "windGustKmh": 14.4,
+            "precipMm": 0,
+            "visibilityM": 3440,
+            "weatherCode": 3
+          }
+        }
+      },
+      "raw": {
+        "temp": -3.1,
+        "feelsLike": -6.3,
+        "humidity": 90,
+        "windKmh": 3.2,
+        "windGustKmh": 7.9,
+        "precipMm": 0,
+        "visibilityM": 6700,
+        "weatherCode": 3,
+        "hoursSinceRain": 25,
+        "observedAt": "2026-12-09T19:45",
+        "timezone": "Europe/Warsaw"
+      }
+    },
+    "weissenstein": {
+      "score": 20,
+      "band": "Fair",
+      "subScores": {
+        "temperature": 60.8,
+        "wetness": 0,
+        "humidity": 0,
+        "wind": 93.7
+      },
+      "overridesApplied": [
+        "precipitating_now"
+      ],
+      "predictions": {
+        "+3h": {
+          "score": 20,
+          "band": "Fair",
+          "subScores": {
+            "temperature": 62.4,
             "wetness": 0,
             "humidity": 0,
-            "wind": 74.2
+            "wind": 97.8
+          },
+          "overridesApplied": [
+            "precipitating_now"
+          ],
+          "at": "2026-12-09T22:00",
+          "raw": {
+            "temp": 0.6,
+            "humidity": 97,
+            "windKmh": 11.9,
+            "windGustKmh": 27,
+            "precipMm": 0,
+            "visibilityM": 520,
+            "weatherCode": 51
+          }
+        },
+        "+6h": {
+          "score": 20,
+          "band": "Fair",
+          "subScores": {
+            "temperature": 64.4,
+            "wetness": 0,
+            "humidity": 0,
+            "wind": 97.8
+          },
+          "overridesApplied": [
+            "precipitating_now"
+          ],
+          "at": "2026-12-10T01:00",
+          "raw": {
+            "temp": 1.1,
+            "humidity": 97,
+            "windKmh": 11.2,
+            "windGustKmh": 27,
+            "precipMm": 0,
+            "visibilityM": 560,
+            "weatherCode": 51
+          }
+        },
+        "+12h": {
+          "score": 20,
+          "band": "Fair",
+          "subScores": {
+            "temperature": 66.4,
+            "wetness": 0,
+            "humidity": 0,
+            "wind": 89.3
+          },
+          "overridesApplied": [
+            "precipitating_now"
+          ],
+          "at": "2026-12-10T07:00",
+          "raw": {
+            "temp": 1.6,
+            "humidity": 98,
+            "windKmh": 9,
+            "windGustKmh": 20.9,
+            "precipMm": 0,
+            "visibilityM": 440,
+            "weatherCode": 61
+          }
+        }
+      },
+      "raw": {
+        "temp": 0.2,
+        "feelsLike": -3.5,
+        "humidity": 95,
+        "windKmh": 10.5,
+        "windGustKmh": 24.1,
+        "precipMm": 0.1,
+        "visibilityM": 4720,
+        "weatherCode": 61,
+        "hoursSinceRain": 0,
+        "observedAt": "2026-12-09T19:45",
+        "timezone": "Europe/Berlin"
+      }
+    },
+    "krottenseer-turm": {
+      "score": 20,
+      "band": "Fair",
+      "subScores": {
+        "temperature": 63.2,
+        "wetness": 0,
+        "humidity": 0,
+        "wind": 100
+      },
+      "overridesApplied": [
+        "precipitating_now"
+      ],
+      "predictions": {
+        "+3h": {
+          "score": 20,
+          "band": "Fair",
+          "subScores": {
+            "temperature": 64.8,
+            "wetness": 0,
+            "humidity": 0,
+            "wind": 100
+          },
+          "overridesApplied": [
+            "precipitating_now"
+          ],
+          "at": "2026-12-09T22:00",
+          "raw": {
+            "temp": 1.2,
+            "humidity": 98,
+            "windKmh": 13.6,
+            "windGustKmh": 29.2,
+            "precipMm": 0.1,
+            "visibilityM": 8160,
+            "weatherCode": 61
+          }
+        },
+        "+6h": {
+          "score": 20,
+          "band": "Fair",
+          "subScores": {
+            "temperature": 67.2,
+            "wetness": 0,
+            "humidity": 0,
+            "wind": 96.8
+          },
+          "overridesApplied": [
+            "precipitating_now"
+          ],
+          "at": "2026-12-10T01:00",
+          "raw": {
+            "temp": 1.8,
+            "humidity": 98,
+            "windKmh": 12.1,
+            "windGustKmh": 26.3,
+            "precipMm": 0.5,
+            "visibilityM": 780,
+            "weatherCode": 55
+          }
+        },
+        "+12h": {
+          "score": 20,
+          "band": "Fair",
+          "subScores": {
+            "temperature": 69.2,
+            "wetness": 0,
+            "humidity": 0,
+            "wind": 93.3
+          },
+          "overridesApplied": [
+            "precipitating_now"
+          ],
+          "at": "2026-12-10T07:00",
+          "raw": {
+            "temp": 2.3,
+            "humidity": 100,
+            "windKmh": 10.6,
+            "windGustKmh": 23.8,
+            "precipMm": 0.1,
+            "visibilityM": 420,
+            "weatherCode": 53
+          }
+        }
+      },
+      "raw": {
+        "temp": 0.8,
+        "feelsLike": -3.1,
+        "humidity": 98,
+        "windKmh": 13.1,
+        "windGustKmh": 29.5,
+        "precipMm": 0.2,
+        "visibilityM": 4180,
+        "weatherCode": 71,
+        "hoursSinceRain": 0,
+        "observedAt": "2026-12-09T19:45",
+        "timezone": "Europe/Berlin"
+      }
+    },
+    "waldkopf-egloffstein": {
+      "score": 15,
+      "band": "Poor",
+      "subScores": {
+        "temperature": 56.8,
+        "wetness": 0,
+        "humidity": 0,
+        "wind": 100
+      },
+      "overridesApplied": [
+        "precipitating_now",
+        "verglas_risk"
+      ],
+      "predictions": {
+        "+3h": {
+          "score": 15,
+          "band": "Poor",
+          "subScores": {
+            "temperature": 58.4,
+            "wetness": 0,
+            "humidity": 0,
+            "wind": 100
+          },
+          "overridesApplied": [
+            "precipitating_now",
+            "verglas_risk"
+          ],
+          "at": "2026-12-09T22:00",
+          "raw": {
+            "temp": -0.4,
+            "humidity": 100,
+            "windKmh": 10.8,
+            "windGustKmh": 30.2,
+            "precipMm": 0,
+            "visibilityM": 280,
+            "weatherCode": 85
+          }
+        },
+        "+6h": {
+          "score": 20,
+          "band": "Fair",
+          "subScores": {
+            "temperature": 60.8,
+            "wetness": 0,
+            "humidity": 0,
+            "wind": 97.8
+          },
+          "overridesApplied": [
+            "precipitating_now"
+          ],
+          "at": "2026-12-10T01:00",
+          "raw": {
+            "temp": 0.2,
+            "humidity": 100,
+            "windKmh": 10.5,
+            "windGustKmh": 27,
+            "precipMm": 0.3,
+            "visibilityM": 300,
+            "weatherCode": 61
+          }
+        },
+        "+12h": {
+          "score": 20,
+          "band": "Fair",
+          "subScores": {
+            "temperature": 62.8,
+            "wetness": 0,
+            "humidity": 0,
+            "wind": 89.7
+          },
+          "overridesApplied": [
+            "precipitating_now"
+          ],
+          "at": "2026-12-10T07:00",
+          "raw": {
+            "temp": 0.7,
+            "humidity": 100,
+            "windKmh": 7.9,
+            "windGustKmh": 21.2,
+            "precipMm": 0,
+            "visibilityM": 240,
+            "weatherCode": 51
+          }
+        }
+      },
+      "raw": {
+        "temp": -0.8,
+        "feelsLike": -4.6,
+        "humidity": 100,
+        "windKmh": 11,
+        "windGustKmh": 30.6,
+        "precipMm": 0.1,
+        "visibilityM": 2180,
+        "weatherCode": 57,
+        "hoursSinceRain": 0,
+        "observedAt": "2026-12-09T19:45",
+        "timezone": "Europe/Berlin"
+      }
+    },
+    "obertrubach": {
+      "score": 15,
+      "band": "Poor",
+      "subScores": {
+        "temperature": 57.2,
+        "wetness": 0,
+        "humidity": 0,
+        "wind": 100
+      },
+      "overridesApplied": [
+        "precipitating_now",
+        "verglas_risk"
+      ],
+      "predictions": {
+        "+3h": {
+          "score": 15,
+          "band": "Poor",
+          "subScores": {
+            "temperature": 58.8,
+            "wetness": 0,
+            "humidity": 0,
+            "wind": 100
+          },
+          "overridesApplied": [
+            "precipitating_now",
+            "verglas_risk"
+          ],
+          "at": "2026-12-09T22:00",
+          "raw": {
+            "temp": -0.3,
+            "humidity": 100,
+            "windKmh": 12.9,
+            "windGustKmh": 30.6,
+            "precipMm": 0.1,
+            "visibilityM": 280,
+            "weatherCode": 85
+          }
+        },
+        "+6h": {
+          "score": 20,
+          "band": "Fair",
+          "subScores": {
+            "temperature": 61.6,
+            "wetness": 0,
+            "humidity": 0,
+            "wind": 99.8
+          },
+          "overridesApplied": [
+            "precipitating_now"
+          ],
+          "at": "2026-12-10T01:00",
+          "raw": {
+            "temp": 0.4,
+            "humidity": 100,
+            "windKmh": 12.7,
+            "windGustKmh": 28.4,
+            "precipMm": 0.3,
+            "visibilityM": 300,
+            "weatherCode": 80
+          }
+        },
+        "+12h": {
+          "score": 20,
+          "band": "Fair",
+          "subScores": {
+            "temperature": 64.4,
+            "wetness": 0,
+            "humidity": 0,
+            "wind": 93.7
+          },
+          "overridesApplied": [
+            "precipitating_now"
+          ],
+          "at": "2026-12-10T07:00",
+          "raw": {
+            "temp": 1.1,
+            "humidity": 100,
+            "windKmh": 10,
+            "windGustKmh": 24.1,
+            "precipMm": 0,
+            "visibilityM": 240,
+            "weatherCode": 51
+          }
+        }
+      },
+      "raw": {
+        "temp": -0.7,
+        "feelsLike": -5,
+        "humidity": 99,
+        "windKmh": 13.8,
+        "windGustKmh": 32,
+        "precipMm": 0.1,
+        "visibilityM": 2180,
+        "weatherCode": 57,
+        "hoursSinceRain": 0,
+        "observedAt": "2026-12-09T19:45",
+        "timezone": "Europe/Berlin"
+      }
+    },
+    "houbirg": {
+      "score": 20,
+      "band": "Fair",
+      "subScores": {
+        "temperature": 63.6,
+        "wetness": 0,
+        "humidity": 0,
+        "wind": 100
+      },
+      "overridesApplied": [
+        "precipitating_now"
+      ],
+      "predictions": {
+        "+3h": {
+          "score": 20,
+          "band": "Fair",
+          "subScores": {
+            "temperature": 65.2,
+            "wetness": 0,
+            "humidity": 0,
+            "wind": 100
+          },
+          "overridesApplied": [
+            "precipitating_now"
+          ],
+          "at": "2026-12-09T22:00",
+          "raw": {
+            "temp": 1.3,
+            "humidity": 98,
+            "windKmh": 14,
+            "windGustKmh": 29.5,
+            "precipMm": 0.3,
+            "visibilityM": 620,
+            "weatherCode": 61
+          }
+        },
+        "+6h": {
+          "score": 20,
+          "band": "Fair",
+          "subScores": {
+            "temperature": 67.2,
+            "wetness": 0,
+            "humidity": 0,
+            "wind": 97.2
+          },
+          "overridesApplied": [
+            "precipitating_now"
+          ],
+          "at": "2026-12-10T01:00",
+          "raw": {
+            "temp": 1.8,
+            "humidity": 99,
+            "windKmh": 13,
+            "windGustKmh": 26.6,
+            "precipMm": 0.1,
+            "visibilityM": 420,
+            "weatherCode": 61
+          }
+        },
+        "+12h": {
+          "score": 20,
+          "band": "Fair",
+          "subScores": {
+            "temperature": 70,
+            "wetness": 0,
+            "humidity": 0,
+            "wind": 92.8
+          },
+          "overridesApplied": [
+            "precipitating_now"
+          ],
+          "at": "2026-12-10T07:00",
+          "raw": {
+            "temp": 2.5,
+            "humidity": 98,
+            "windKmh": 8.9,
+            "windGustKmh": 23.4,
+            "precipMm": 0.1,
+            "visibilityM": 320,
+            "weatherCode": 53
+          }
+        }
+      },
+      "raw": {
+        "temp": 0.9,
+        "feelsLike": -3.2,
+        "humidity": 97,
+        "windKmh": 13.8,
+        "windGustKmh": 29.2,
+        "precipMm": 0.2,
+        "visibilityM": 2620,
+        "weatherCode": 73,
+        "hoursSinceRain": 0,
+        "observedAt": "2026-12-09T19:45",
+        "timezone": "Europe/Berlin"
+      }
+    },
+    "lubonice": {
+      "score": 15,
+      "band": "Poor",
+      "subScores": {
+        "temperature": 55.2,
+        "wetness": 87.5,
+        "humidity": 20,
+        "wind": 88.3
+      },
+      "overridesApplied": [
+        "verglas_risk"
+      ],
+      "predictions": {
+        "+3h": {
+          "score": 15,
+          "band": "Poor",
+          "subScores": {
+            "temperature": 52,
+            "wetness": 90.6,
+            "humidity": 16,
+            "wind": 94.7
+          },
+          "overridesApplied": [
+            "verglas_risk"
+          ],
+          "at": "2026-12-09T22:00",
+          "raw": {
+            "temp": -2,
+            "humidity": 91,
+            "windKmh": 11.4,
+            "windGustKmh": 24.8,
+            "precipMm": 0,
+            "visibilityM": 26720,
+            "weatherCode": 2
+          }
+        },
+        "+6h": {
+          "score": 15,
+          "band": "Poor",
+          "subScores": {
+            "temperature": 56.8,
+            "wetness": 93.8,
+            "humidity": 4,
+            "wind": 96.8
+          },
+          "overridesApplied": [
+            "verglas_risk"
+          ],
+          "at": "2026-12-10T01:00",
+          "raw": {
+            "temp": -0.8,
+            "humidity": 94,
+            "windKmh": 12.3,
+            "windGustKmh": 26.3,
+            "precipMm": 0,
+            "visibilityM": 26580,
+            "weatherCode": 3
+          }
+        },
+        "+12h": {
+          "score": 20,
+          "band": "Fair",
+          "subScores": {
+            "temperature": 63.2,
+            "wetness": 0,
+            "humidity": 8,
+            "wind": 100
+          },
+          "overridesApplied": [
+            "precipitating_now"
+          ],
+          "at": "2026-12-10T07:00",
+          "raw": {
+            "temp": 0.8,
+            "humidity": 93,
+            "windKmh": 15.6,
+            "windGustKmh": 33.1,
+            "precipMm": 0.4,
+            "visibilityM": 7740,
+            "weatherCode": 61
+          }
+        }
+      },
+      "raw": {
+        "temp": -1.2,
+        "feelsLike": -5.1,
+        "humidity": 90,
+        "windKmh": 9.4,
+        "windGustKmh": 20.2,
+        "precipMm": 0,
+        "visibilityM": 27600,
+        "weatherCode": 3,
+        "hoursSinceRain": 36,
+        "observedAt": "2026-12-09T19:45",
+        "timezone": "Europe/Warsaw"
+      }
+    },
+    "batorowek": {
+      "score": 15,
+      "band": "Poor",
+      "subScores": {
+        "temperature": 50.4,
+        "wetness": 0,
+        "humidity": 0,
+        "wind": 70.7
+      },
+      "overridesApplied": [
+        "precipitating_now",
+        "wet_sensitive_rock",
+        "verglas_risk"
+      ],
+      "predictions": {
+        "+3h": {
+          "score": 15,
+          "band": "Poor",
+          "subScores": {
+            "temperature": 51.2,
+            "wetness": 0,
+            "humidity": 0,
+            "wind": 80.3
           },
           "overridesApplied": [
             "precipitating_now",
             "wet_sensitive_rock",
             "verglas_risk"
           ],
-          "at": "2026-12-09T17:00",
+          "at": "2026-12-09T22:00",
           "raw": {
-            "temp": -2.4,
-            "humidity": 98,
-            "windKmh": 26.9,
-            "windGustKmh": 68.4,
-            "precipMm": 0.6,
-            "visibilityM": 2660,
+            "temp": -2.2,
+            "humidity": 100,
+            "windKmh": 23.9,
+            "windGustKmh": 64.1,
+            "precipMm": 0.4,
+            "visibilityM": 1100,
             "weatherCode": 71
+          }
+        },
+        "+6h": {
+          "score": 15,
+          "band": "Poor",
+          "subScores": {
+            "temperature": 52.8,
+            "wetness": 0,
+            "humidity": 0,
+            "wind": 94.4
+          },
+          "overridesApplied": [
+            "precipitating_now",
+            "wet_sensitive_rock",
+            "verglas_risk"
+          ],
+          "at": "2026-12-10T01:00",
+          "raw": {
+            "temp": -1.8,
+            "humidity": 98,
+            "windKmh": 21.1,
+            "windGustKmh": 54,
+            "precipMm": 0.4,
+            "visibilityM": 3060,
+            "weatherCode": 85
+          }
+        },
+        "+12h": {
+          "score": 15,
+          "band": "Poor",
+          "subScores": {
+            "temperature": 58.4,
+            "wetness": 0,
+            "humidity": 0,
+            "wind": 100
+          },
+          "overridesApplied": [
+            "precipitating_now",
+            "wet_sensitive_rock",
+            "verglas_risk"
+          ],
+          "at": "2026-12-10T07:00",
+          "raw": {
+            "temp": -0.4,
+            "humidity": 100,
+            "windKmh": 20.2,
+            "windGustKmh": 49.7,
+            "precipMm": 0.3,
+            "visibilityM": 420,
+            "weatherCode": 85
           }
         }
       },
       "raw": {
-        "temp": -4.5,
-        "feelsLike": -9.6,
-        "humidity": 97,
-        "windKmh": 16,
-        "windGustKmh": 38.5,
+        "temp": -2.4,
+        "feelsLike": -8.6,
+        "humidity": 100,
+        "windKmh": 25.9,
+        "windGustKmh": 70.9,
         "precipMm": 0,
-        "visibilityM": 200,
-        "weatherCode": 3,
-        "hoursSinceRain": 14,
-        "observedAt": "2026-12-09T05:30",
+        "visibilityM": 1020,
+        "weatherCode": 77,
+        "hoursSinceRain": 0,
+        "observedAt": "2026-12-09T19:45",
         "timezone": "Europe/Warsaw"
       }
     }
